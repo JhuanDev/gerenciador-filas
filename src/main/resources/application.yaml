@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: gerenciador-filas
+  jpa:
+    show-sql: true
+  h2:
+    console:
+      enable: true

@@ -20,7 +20,7 @@ public class Senha {
     @Enumerated(EnumType.STRING)
     private StatusSenha status;
 
-    private LocalDateTime dataemissao;
+    private LocalDateTime dataEmissao;
 
     public Senha() {
     }
@@ -41,16 +41,14 @@ public class Senha {
         return status;
     }
 
-    public LocalDateTime getDataemissao() {
-        return dataemissao;
-    }
+    public LocalDateTime getDataEmissao() {return dataEmissao;}
 
     public void setNumero(Integer numero) {
         this.numero = numero;
     }
 
-    public void setDataemissao(LocalDateTime dataemissao) {
-        this.dataemissao = dataemissao;
+    public void setDataEmissao(LocalDateTime dataEmissao) {
+        this.dataEmissao = dataEmissao;
     }
 
     public void setStatus(StatusSenha status) {

@@ -6,6 +6,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
 
-public interface SenhaRepositoy extends JpaRepository<Senha, Long> {
+public interface SenhaRepository extends JpaRepository<Senha, Long> {
     Optional<Senha> findTopByCategoriaOrderByNumeroDesc(Categoria categoria);
 }
